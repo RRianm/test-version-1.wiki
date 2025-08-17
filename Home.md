@@ -1,5 +1,5 @@
 # Welcome to the test-version-1 wiki
--repository was created by Rian and Jitendra Manocha
+-repository was created by Rian and Jiten
 
 
 ## Hello and welcome to test-version-1's wiki
